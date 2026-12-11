@@ -1,0 +1,27 @@
+{
+  "name": "seg2102-login-injection-study",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SEG2102 Group 67 - Comparative analysis of parameterized queries and schema validation against login injection (NoSQL / MongoDB part)",
+  "scripts": {
+    "nosql:init": "tsx db/nosql/init_collection.ts",
+    "nosql:seed": "tsx db/nosql/seed.ts",
+    "nosql:server": "tsx src/server.ts",
+    "nosql:simulate": "tsx scripts/simulate_nosql.ts",
+    "nosql:smoke": "tsx scripts/simulate_nosql.ts --sizes 1000 --iterations 60 --rounds 1 --warmup 10",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": { "node": ">=20" }
+}

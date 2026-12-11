@@ -1,0 +1,181 @@
+dataset_size,mode,attack_id,attack,attempts,bypasses,prevented_pct,http_400,http_401,http_5xx
+1000,"schema_validation","A07","username+password $nin []",75,0,100,75,0,0
+1000,"schema_validation","A02","username+password $ne null",75,0,100,75,0,0
+1000,"schema_validation","A11","username $regex ^admin$ /i",75,0,100,75,0,0
+1000,"schema_validation","A05","username $regex ^adm",75,0,100,75,0,0
+1000,"schema_validation","A09","password $gte \"\" (known user)",75,0,100,75,0,0
+1000,"schema_validation","A10","password $not $eq (known user)",75,0,100,75,0,0
+1000,"schema_validation","A08","username+password $exists true",75,0,100,75,0,0
+1000,"schema_validation","A04","username+password $regex .*",75,0,100,75,0,0
+1000,"schema_validation","A06","username $in [admin,root]",75,0,100,75,0,0
+1000,"schema_validation","A12","password $type string",75,0,100,75,0,0
+1000,"schema_validation","A01","password $ne null (known user)",75,0,100,75,0,0
+1000,"schema_validation","A03","username+password $gt \"\"",75,0,100,75,0,0
+1000,"vulnerable","A12","password $type string",75,75,0,0,0,0
+1000,"vulnerable","A07","username+password $nin []",75,75,0,0,0,0
+1000,"vulnerable","A10","password $not $eq (known user)",75,75,0,0,0,0
+1000,"vulnerable","A02","username+password $ne null",75,75,0,0,0,0
+1000,"vulnerable","A06","username $in [admin,root]",75,75,0,0,0,0
+1000,"vulnerable","A01","password $ne null (known user)",75,75,0,0,0,0
+1000,"vulnerable","A04","username+password $regex .*",75,75,0,0,0,0
+1000,"vulnerable","A05","username $regex ^adm",75,75,0,0,0,0
+1000,"vulnerable","A08","username+password $exists true",75,75,0,0,0,0
+1000,"vulnerable","A03","username+password $gt \"\"",75,75,0,0,0,0
+1000,"vulnerable","A09","password $gte \"\" (known user)",75,75,0,0,0,0
+1000,"vulnerable","A11","username $regex ^admin$ /i",75,75,0,0,0,0
+1000,"combined","A06","username $in [admin,root]",75,0,100,75,0,0
+1000,"combined","A07","username+password $nin []",75,0,100,75,0,0
+1000,"combined","A02","username+password $ne null",75,0,100,75,0,0
+1000,"combined","A01","password $ne null (known user)",75,0,100,75,0,0
+1000,"combined","A10","password $not $eq (known user)",75,0,100,75,0,0
+1000,"combined","A03","username+password $gt \"\"",75,0,100,75,0,0
+1000,"combined","A05","username $regex ^adm",75,0,100,75,0,0
+1000,"combined","A04","username+password $regex .*",75,0,100,75,0,0
+1000,"combined","A11","username $regex ^admin$ /i",75,0,100,75,0,0
+1000,"combined","A09","password $gte \"\" (known user)",75,0,100,75,0,0
+1000,"combined","A08","username+password $exists true",75,0,100,75,0,0
+1000,"combined","A12","password $type string",75,0,100,75,0,0
+1000,"safe_binding","A05","username $regex ^adm",75,0,100,75,0,0
+1000,"safe_binding","A04","username+password $regex .*",75,0,100,75,0,0
+1000,"safe_binding","A10","password $not $eq (known user)",75,0,100,75,0,0
+1000,"safe_binding","A07","username+password $nin []",75,0,100,75,0,0
+1000,"safe_binding","A02","username+password $ne null",75,0,100,75,0,0
+1000,"safe_binding","A06","username $in [admin,root]",75,0,100,75,0,0
+1000,"safe_binding","A08","username+password $exists true",75,0,100,75,0,0
+1000,"safe_binding","A01","password $ne null (known user)",75,0,100,75,0,0
+1000,"safe_binding","A09","password $gte \"\" (known user)",75,0,100,75,0,0
+1000,"safe_binding","A03","username+password $gt \"\"",75,0,100,75,0,0
+1000,"safe_binding","A11","username $regex ^admin$ /i",75,0,100,75,0,0
+1000,"safe_binding","A12","password $type string",75,0,100,75,0,0
+1000,"collection_schema_only","A03","username+password $gt \"\"",75,75,0,0,0,0
+1000,"collection_schema_only","A05","username $regex ^adm",75,75,0,0,0,0
+1000,"collection_schema_only","A06","username $in [admin,root]",75,75,0,0,0,0
+1000,"collection_schema_only","A04","username+password $regex .*",75,75,0,0,0,0
+1000,"collection_schema_only","A02","username+password $ne null",75,75,0,0,0,0
+1000,"collection_schema_only","A08","username+password $exists true",75,75,0,0,0,0
+1000,"collection_schema_only","A12","password $type string",75,75,0,0,0,0
+1000,"collection_schema_only","A01","password $ne null (known user)",75,75,0,0,0,0
+1000,"collection_schema_only","A09","password $gte \"\" (known user)",75,75,0,0,0,0
+1000,"collection_schema_only","A10","password $not $eq (known user)",75,75,0,0,0,0
+1000,"collection_schema_only","A07","username+password $nin []",75,75,0,0,0,0
+1000,"collection_schema_only","A11","username $regex ^admin$ /i",75,75,0,0,0,0
+10000,"combined","A04","username+password $regex .*",75,0,100,75,0,0
+10000,"combined","A07","username+password $nin []",75,0,100,75,0,0
+10000,"combined","A12","password $type string",75,0,100,75,0,0
+10000,"combined","A03","username+password $gt \"\"",75,0,100,75,0,0
+10000,"combined","A08","username+password $exists true",75,0,100,75,0,0
+10000,"combined","A01","password $ne null (known user)",75,0,100,75,0,0
+10000,"combined","A06","username $in [admin,root]",75,0,100,75,0,0
+10000,"combined","A11","username $regex ^admin$ /i",75,0,100,75,0,0
+10000,"combined","A09","password $gte \"\" (known user)",75,0,100,75,0,0
+10000,"combined","A02","username+password $ne null",75,0,100,75,0,0
+10000,"combined","A10","password $not $eq (known user)",75,0,100,75,0,0
+10000,"combined","A05","username $regex ^adm",75,0,100,75,0,0
+10000,"safe_binding","A10","password $not $eq (known user)",75,0,100,75,0,0
+10000,"safe_binding","A08","username+password $exists true",75,0,100,75,0,0
+10000,"safe_binding","A05","username $regex ^adm",75,0,100,75,0,0
+10000,"safe_binding","A03","username+password $gt \"\"",75,0,100,75,0,0
+10000,"safe_binding","A11","username $regex ^admin$ /i",75,0,100,75,0,0
+10000,"safe_binding","A02","username+password $ne null",75,0,100,75,0,0
+10000,"safe_binding","A06","username $in [admin,root]",75,0,100,75,0,0
+10000,"safe_binding","A12","password $type string",75,0,100,75,0,0
+10000,"safe_binding","A09","password $gte \"\" (known user)",75,0,100,75,0,0
+10000,"safe_binding","A07","username+password $nin []",75,0,100,75,0,0
+10000,"safe_binding","A04","username+password $regex .*",75,0,100,75,0,0
+10000,"safe_binding","A01","password $ne null (known user)",75,0,100,75,0,0
+10000,"vulnerable","A12","password $type string",75,75,0,0,0,0
+10000,"vulnerable","A06","username $in [admin,root]",75,75,0,0,0,0
+10000,"vulnerable","A09","password $gte \"\" (known user)",75,75,0,0,0,0
+10000,"vulnerable","A08","username+password $exists true",75,75,0,0,0,0
+10000,"vulnerable","A11","username $regex ^admin$ /i",75,75,0,0,0,0
+10000,"vulnerable","A02","username+password $ne null",75,75,0,0,0,0
+10000,"vulnerable","A05","username $regex ^adm",75,75,0,0,0,0
+10000,"vulnerable","A04","username+password $regex .*",75,75,0,0,0,0
+10000,"vulnerable","A03","username+password $gt \"\"",75,75,0,0,0,0
+10000,"vulnerable","A07","username+password $nin []",75,75,0,0,0,0
+10000,"vulnerable","A01","password $ne null (known user)",75,75,0,0,0,0
+10000,"vulnerable","A10","password $not $eq (known user)",75,75,0,0,0,0
+10000,"schema_validation","A12","password $type string",75,0,100,75,0,0
+10000,"schema_validation","A02","username+password $ne null",75,0,100,75,0,0
+10000,"schema_validation","A10","password $not $eq (known user)",75,0,100,75,0,0
+10000,"schema_validation","A09","password $gte \"\" (known user)",75,0,100,75,0,0
+10000,"schema_validation","A06","username $in [admin,root]",75,0,100,75,0,0
+10000,"schema_validation","A07","username+password $nin []",75,0,100,75,0,0
+10000,"schema_validation","A08","username+password $exists true",75,0,100,75,0,0
+10000,"schema_validation","A04","username+password $regex .*",75,0,100,75,0,0
+10000,"schema_validation","A01","password $ne null (known user)",75,0,100,75,0,0
+10000,"schema_validation","A05","username $regex ^adm",75,0,100,75,0,0
+10000,"schema_validation","A11","username $regex ^admin$ /i",75,0,100,75,0,0
+10000,"schema_validation","A03","username+password $gt \"\"",75,0,100,75,0,0
+10000,"collection_schema_only","A09","password $gte \"\" (known user)",75,75,0,0,0,0
+10000,"collection_schema_only","A05","username $regex ^adm",75,75,0,0,0,0
+10000,"collection_schema_only","A12","password $type string",75,75,0,0,0,0
+10000,"collection_schema_only","A02","username+password $ne null",75,75,0,0,0,0
+10000,"collection_schema_only","A04","username+password $regex .*",75,75,0,0,0,0
+10000,"collection_schema_only","A10","password $not $eq (known user)",75,75,0,0,0,0
+10000,"collection_schema_only","A07","username+password $nin []",75,75,0,0,0,0
+10000,"collection_schema_only","A11","username $regex ^admin$ /i",75,75,0,0,0,0
+10000,"collection_schema_only","A08","username+password $exists true",75,75,0,0,0,0
+10000,"collection_schema_only","A03","username+password $gt \"\"",75,75,0,0,0,0
+10000,"collection_schema_only","A01","password $ne null (known user)",75,75,0,0,0,0
+10000,"collection_schema_only","A06","username $in [admin,root]",75,75,0,0,0,0
+50000,"combined","A02","username+password $ne null",75,0,100,75,0,0
+50000,"combined","A09","password $gte \"\" (known user)",75,0,100,75,0,0
+50000,"combined","A05","username $regex ^adm",75,0,100,75,0,0
+50000,"combined","A11","username $regex ^admin$ /i",75,0,100,75,0,0
+50000,"combined","A10","password $not $eq (known user)",75,0,100,75,0,0
+50000,"combined","A07","username+password $nin []",75,0,100,75,0,0
+50000,"combined","A03","username+password $gt \"\"",75,0,100,75,0,0
+50000,"combined","A12","password $type string",75,0,100,75,0,0
+50000,"combined","A06","username $in [admin,root]",75,0,100,75,0,0
+50000,"combined","A01","password $ne null (known user)",75,0,100,75,0,0
+50000,"combined","A08","username+password $exists true",75,0,100,75,0,0
+50000,"combined","A04","username+password $regex .*",75,0,100,75,0,0
+50000,"collection_schema_only","A09","password $gte \"\" (known user)",75,75,0,0,0,0
+50000,"collection_schema_only","A12","password $type string",75,75,0,0,0,0
+50000,"collection_schema_only","A07","username+password $nin []",75,75,0,0,0,0
+50000,"collection_schema_only","A01","password $ne null (known user)",75,75,0,0,0,0
+50000,"collection_schema_only","A02","username+password $ne null",75,75,0,0,0,0
+50000,"collection_schema_only","A03","username+password $gt \"\"",75,75,0,0,0,0
+50000,"collection_schema_only","A05","username $regex ^adm",75,75,0,0,0,0
+50000,"collection_schema_only","A08","username+password $exists true",75,75,0,0,0,0
+50000,"collection_schema_only","A06","username $in [admin,root]",75,75,0,0,0,0
+50000,"collection_schema_only","A04","username+password $regex .*",75,75,0,0,0,0
+50000,"collection_schema_only","A10","password $not $eq (known user)",75,75,0,0,0,0
+50000,"collection_schema_only","A11","username $regex ^admin$ /i",75,75,0,0,0,0
+50000,"schema_validation","A04","username+password $regex .*",75,0,100,75,0,0
+50000,"schema_validation","A02","username+password $ne null",75,0,100,75,0,0
+50000,"schema_validation","A01","password $ne null (known user)",75,0,100,75,0,0
+50000,"schema_validation","A07","username+password $nin []",75,0,100,75,0,0
+50000,"schema_validation","A08","username+password $exists true",75,0,100,75,0,0
+50000,"schema_validation","A10","password $not $eq (known user)",75,0,100,75,0,0
+50000,"schema_validation","A11","username $regex ^admin$ /i",75,0,100,75,0,0
+50000,"schema_validation","A06","username $in [admin,root]",75,0,100,75,0,0
+50000,"schema_validation","A05","username $regex ^adm",75,0,100,75,0,0
+50000,"schema_validation","A09","password $gte \"\" (known user)",75,0,100,75,0,0
+50000,"schema_validation","A03","username+password $gt \"\"",75,0,100,75,0,0
+50000,"schema_validation","A12","password $type string",75,0,100,75,0,0
+50000,"vulnerable","A04","username+password $regex .*",75,75,0,0,0,0
+50000,"vulnerable","A02","username+password $ne null",75,75,0,0,0,0
+50000,"vulnerable","A12","password $type string",75,75,0,0,0,0
+50000,"vulnerable","A08","username+password $exists true",75,75,0,0,0,0
+50000,"vulnerable","A09","password $gte \"\" (known user)",75,75,0,0,0,0
+50000,"vulnerable","A10","password $not $eq (known user)",75,75,0,0,0,0
+50000,"vulnerable","A03","username+password $gt \"\"",75,75,0,0,0,0
+50000,"vulnerable","A05","username $regex ^adm",75,75,0,0,0,0
+50000,"vulnerable","A11","username $regex ^admin$ /i",75,75,0,0,0,0
+50000,"vulnerable","A07","username+password $nin []",75,75,0,0,0,0
+50000,"vulnerable","A01","password $ne null (known user)",75,75,0,0,0,0
+50000,"vulnerable","A06","username $in [admin,root]",75,75,0,0,0,0
+50000,"safe_binding","A11","username $regex ^admin$ /i",75,0,100,75,0,0
+50000,"safe_binding","A01","password $ne null (known user)",75,0,100,75,0,0
+50000,"safe_binding","A05","username $regex ^adm",75,0,100,75,0,0
+50000,"safe_binding","A03","username+password $gt \"\"",75,0,100,75,0,0
+50000,"safe_binding","A08","username+password $exists true",75,0,100,75,0,0
+50000,"safe_binding","A06","username $in [admin,root]",75,0,100,75,0,0
+50000,"safe_binding","A04","username+password $regex .*",75,0,100,75,0,0
+50000,"safe_binding","A10","password $not $eq (known user)",75,0,100,75,0,0
+50000,"safe_binding","A07","username+password $nin []",75,0,100,75,0,0
+50000,"safe_binding","A09","password $gte \"\" (known user)",75,0,100,75,0,0
+50000,"safe_binding","A12","password $type string",75,0,100,75,0,0
+50000,"safe_binding","A02","username+password $ne null",75,0,100,75,0,0

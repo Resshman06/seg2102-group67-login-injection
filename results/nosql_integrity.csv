@@ -1,0 +1,9 @@
+test,unvalidated,schema_validated
+"W1 username is an operator object {$ne:null}","ACCEPTED","REJECTED"
+"W2 extra privileged field isAdmin:true","ACCEPTED","REJECTED"
+"W3 role outside enum (\"superadmin\")","ACCEPTED","REJECTED"
+"W4 plaintext password stored as passwordHash","ACCEPTED","REJECTED"
+"W5 username with SQL/NoSQL meta-characters","ACCEPTED","REJECTED"
+"W6 required field \"role\" missing","ACCEPTED","REJECTED"
+"W7 createdAt stored as string","ACCEPTED","REJECTED"
+"W8 well-formed document (control, must be accepted)","ACCEPTED","ACCEPTED"
