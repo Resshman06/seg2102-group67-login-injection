@@ -38,7 +38,7 @@ curl -X POST localhost:3000/api/nosql/login/vulnerable -H "Content-Type: applica
 ```
 On Windows PowerShell use `curl.exe` and escape quotes, or use Postman/Thunder Client.
 
-## 5. Run the simulation (this produces your report evidence)
+## 5. Run the simulation 
 ```bash
 npm run nosql:smoke         # ~5 s sanity check
 npm run nosql:simulate      # full run: sizes 1k/10k/50k, 3 rounds, 300 iterations per category
@@ -60,9 +60,3 @@ Outputs in `results/`:
 * **rss_peak_mb / heap_used_mb** = Node process memory; **mongod_resident_mb** from `serverStatus().mem.resident`.
 * Modes are executed in random order each round to limit ordering bias; warm-up requests are discarded.
 
-## 7. Design notes & limitations (reuse in the report)
-* Credentials are stored as a keyed HMAC-SHA256 digest rather than bcrypt/argon2 so the digest can sit inside the DB filter (the pattern that enables operator injection) and so that benchmarks measure *defence* overhead, not password-hashing cost.
-* The vulnerable handler uses a deliberately lenient `legacyHash()` that only hashes strings, modelling sloppy "normalise if possible" code.
-* `$jsonSchema` validates writes only; it cannot stop injection through `find()` filters (see `collection_schema_only`).
-* JSON bodies only; `application/x-www-form-urlencoded` with `qs` (e.g. `password[$ne]=1`) is not covered — good future-work item.
-* Client and server share one Node process, so CPU/memory include the load generator; the absolute numbers depend on your machine. Compare modes, not machines.
